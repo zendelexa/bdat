@@ -1,0 +1,1068 @@
+"Name", "Age", "Position
+"
+"Jeffrey P. Bezos", "61", "Executive Chair
+"
+"Andrew R. Jassy", "57", "President and Chief Executive Officer
+"
+"Matthew S. Garman", "48", "CEO Amazon Web Services
+"
+"Douglas J. Herrington", "58", "CEO Worldwide Amazon Stores
+"
+"Brian T. Olsavsky", "61", "Senior Vice President and Chief Financial Officer
+"
+"Shelley L. Reynolds", "60", "Vice President, Worldwide Controller, and Principal Accounting Officer
+"
+"David A. Zapolsky", "61", "Senior Vice President, Global Public Policy and General Counsel
+"
+
+"Name", "Age", "Position
+"
+"Jeffrey P. Bezos", "61", "Executive Chair
+"
+"Andrew R. Jassy", "57", "President and Chief Executive Officer
+"
+"Keith B. Alexander", "73", "Former Chair and CEO of IronNet, Inc.
+"
+"Edith W. Cooper", "63", "Former Executive Vice President, Goldman Sachs Group, Inc.
+"
+"Jamie S. Gorelick", "74", "Partner, Wilmer Cutler Pickering Hale and Dorr LLP
+"
+"Daniel P. Huttenlocher", "66", "Dean, MIT Schwarzman College of Computing
+"
+"Andrew Y. Ng", "48", "Managing General Partner, AI Fund, L.P.
+"
+"Indra K. Nooyi", "69", "Former Chair and CEO, PepsiCo, Inc.
+"
+"Jonathan J. Rubinstein", "68", "Former co-CEO, Bridgewater Associates, LP
+"
+"Brad D. Smith", "60", "President, Marshall University
+"
+"Patricia Q. Stonesifer", "68", "Former President and Chief Executive Officer, Martha’s Table
+"
+"Wendell P. Weeks", "65", "Chairman and CEO, Corning Incorporated
+"
+
+"Description of Use", "Leased Square Footage (1)", "Owned Square Footage", "Location
+"
+"Office space", "29,551", "9,104", "North America
+"
+"Office space", "23,771", "1,802", "International
+"
+"Physical stores (2)", "23,975", "707", "North America
+"
+"Physical stores (2)", "222", "—", "International
+"
+"Fulfillment, data centers, and other", "448,168", "36,869", "North America
+"
+"Fulfillment, data centers, and other", "176,287", "18,958", "International
+"
+"Total", "701,974", "67,440", "
+"
+
+"Segment", "Leased Square Footage (1)", "Owned Square Footage (1)
+"
+"North America", "457,104", "20,741
+"
+"International", "166,673", "11,741
+"
+"AWS", "24,875", "24,052
+"
+"Total", "648,652", "56,534
+"
+
+"Year Ended December 31,", "2023", "2024
+"
+"Net Sales:
+"
+"North America", "$352,828", "$387,497
+"
+"International", "$131,200", "$142,906
+"
+"AWS", "$90,757", "$107,556
+"
+"Consolidated", "$574,785", "$637,959
+"
+"Year-over-year Percentage Growth:
+"
+"North America", "12%", "10%
+"
+"International", "11%", "9%
+"
+"AWS", "13%", "19%
+"
+"Consolidated", "12%", "11%
+"
+"Year-over-year Percentage Growth, excluding foreign exchange:
+"
+"North America", "12%", "10%
+"
+"International", "11%", "10%
+"
+"AWS", "13%", "19%
+"
+"Consolidated", "12%", "11%
+"
+"Net Sales Mix:
+"
+"North America", "61%", "61%
+"
+"International", "23%", "22%
+"
+"AWS", "16%", "17%
+"
+"Consolidated", "100%", "100%
+"
+
+"Year Ended December 31,", "2023", "2024
+"
+"Operating Expenses:
+"
+"Cost of sales", "$304,739", "$326,288
+"
+"Fulfillment", "$90,619", "$98,505
+"
+"Technology and infrastructure", "$85,622", "$88,544
+"
+"Sales and marketing", "$44,370", "$43,907
+"
+"General and administrative", "$11,816", "$11,359
+"
+"Other operating expense (income), net", "$767", "$763
+"
+"Total operating expenses", "$537,933", "$569,366
+"
+"Year-over-year Percentage Growth (Decline):
+"
+"Cost of sales", "6%", "7%
+"
+"Fulfillment", "7%", "9%
+"
+"Technology and infrastructure", "17%", "3%
+"
+"Sales and marketing", "5%", "(1)%
+"
+"General and administrative", "(1)%", "(4)%
+"
+"Other operating expense (income), net", "(39)%", "(1)%
+"
+"Percent of Net Sales:
+"
+"Cost of sales", "53.0%", "51.1%
+"
+"Fulfillment", "15.8%", "15.4%
+"
+"Technology and infrastructure", "14.9%", "13.9%
+"
+"Sales and marketing", "7.7%", "6.9%
+"
+"General and administrative", "2.1%", "1.8%
+"
+"Other operating expense (income), net", "0.1%", "0.1%
+"
+
+"Year Ended December 31,", "2023", "2024
+"
+"Operating Income (Loss)
+"
+"North America", "$14,877", "$24,967
+"
+"International", "($2,656)", "$3,792
+"
+"AWS", "$24,631", "$39,834
+"
+"Consolidated", "$36,852", "$68,593
+"
+
+"Year Ended December 31,", "2023", "2024
+"
+"Cash provided by (used in):
+"
+"Operating activities", "$84,946", "$115,877
+"
+"Investing activities", "($49,833)", "($94,342)
+"
+"Financing activities", "($15,879)", "($11,812)
+"
+
+"Year Ended December 31,", "2023", "2024
+"
+"Net cash provided by operating activities", "$84,946", "$115,877
+"
+"Purchases of property and equipment, net", "($48,133)", "($77,658)
+"
+"Free cash flow", "$36,813", "$38,219
+"
+
+"Year Ended December 31,", "2023", "2024
+"
+"Net cash provided by operating activities", "$84,946", "$115,877
+"
+"Purchases of property and equipment, net", "($48,133)", "($77,658)
+"
+"Free cash flow", "$36,813", "$38,219
+"
+"Principal repayments of finance leases", "($4,384)", "($2,043)
+"
+"Principal repayments of financing obligations", "($271)", "($669)
+"
+"Free cash flow less principal repayments", "$32,158", "$35,507
+"
+
+"Year Ended December 31,", "2023", "2024
+"
+"Net cash provided by operating activities", "$84,946", "$115,877
+"
+"Purchases of property and equipment, net", "($48,133)", "($77,658)
+"
+"Free cash flow", "$36,813", "$38,219
+"
+"Equipment acquired under finance leases", "($310)", "($572)
+"
+"Principal repayments of all other finance leases", "($683)", "($767)
+"
+"Principal repayments of financing obligations", "($271)", "($669)
+"
+"Free cash flow less equipment finance leases", "$35,549", "$36,211
+"
+
+"Year Ended December 31, 2023", "As Reported", "Exchange Rate Effect (1)", "At Prior Year Rates (2)
+"
+"Net sales", "$574,785", "$71", "$574,856
+"
+"Operating expenses", "$537,933", "$531", "$538,464
+"
+"Operating income", "$36,852", "($460)", "$36,392
+"
+"Year Ended December 31, 2024", "As Reported", "Exchange Rate Effect (1)", "At Prior Year Rates (2)
+"
+"Net sales", "$637,959", "$2,335", "$640,294
+"
+"Operating expenses", "$569,366", "$2,466", "$571,832
+"
+"Operating income", "$68,593", "($131)", "$68,462
+"
+
+"", "2025", "2026", "2027", "2028", "2029", "Thereafter", "Total", "Estimated Fair Value as of Dec 31, 2024
+"
+"Money market funds", "$28,282", "$—", "$—", "$—", "$—", "$—", "$28,282", "$28,282
+"
+"Weighted average interest rate", "4.42%", "—%", "—%", "—%", "—%", "—%", "4.42%", "
+"
+"Corporate debt securities", "$47,908", "$1,779", "$1,086", "$311", "$55", "$—", "$51,139", "$50,912
+"
+"Weighted average interest rate", "4.65%", "3.48%", "4.49%", "4.65%", "4.83%", "—%", "4.60%", "
+"
+"U.S. government and agency securities", "$1,986", "$928", "$215", "$65", "$50", "$213", "$3,457", "$3,401
+"
+"Weighted average interest rate", "3.95%", "2.92%", "3.83%", "2.72%", "2.57%", "2.04%", "3.51%", "
+"
+"Asset-backed securities", "$450", "$262", "$195", "$226", "$188", "$220", "$1,541", "$1,523
+"
+"Weighted average interest rate", "3.19%", "4.74%", "4.59%", "4.84%", "3.29%", "3.40%", "3.92%", "
+"
+"Foreign government and agency securities", "$151", "$2", "$27", "$—", "$—", "$—", "$180", "$177
+"
+"Weighted average interest rate", "4.50%", "4.60%", "4.31%", "—%", "—%", "—%", "4.48%", "
+"
+"Other debt securities", "$44", "$8", "$8", "$8", "$—", "$—", "$68", "$67
+"
+"Weighted average interest rate", "0.99%", "4.49%", "4.11%", "4.29%", "—%", "—%", "2.13%", "
+"
+"Cash equivalents and marketable debt securities", "$78,821", "$2,979", "$1,531", "$610", "$293", "$433", "$84,667", "
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD", "$36,477", "$54,253", "$73,890
+"
+"OPERATING ACTIVITIES:
+"
+"Net income (loss)", " (2,722)", "30,425", "59,248
+"
+"Adjustments to reconcile net income (loss) to net cash from operating activities:
+"
+"Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other", "41,921", "48,663", "52,795
+"
+"Stock-based compensation", "19,621", "24,023", "22,011
+"
+"Non-operating expense (income), net", "16,966", "(748)", "2,012
+"
+"Deferred income taxes", "(8,148)", "(5,876)", "(4,648)
+"
+"Changes in operating assets and liabilities:
+"
+"Inventories", "(2,592)", "1,449", "(1,884)
+"
+"Accounts receivable, net and other", "(8,622)", "(8,348)", "(3,249)
+"
+"Other assets", "(13,275)", "(12,265)", "(14,483)
+"
+"Accounts payable", "2,945", "5,473", "2,972
+"
+"Accrued expenses and other", "(1,558)", "(2,428)", "(2,904)
+"
+"Unearned revenue", "2,216", "4,578", "4,007
+"
+"Net cash provided by (used in) operating activities", "46,752", "84,946", "115,877
+"
+"INVESTING ACTIVITIES:
+"
+"Purchases of property and equipment", "(63,645)", "(52,729)", "(82,999)
+"
+"Proceeds from property and equipment sales and incentives", "5,324", "4,596", "5,341
+"
+"Acquisitions, net of cash acquired, non-marketable investments, and other", "(8,316)", "(5,839)", "(7,082)
+"
+"Sales and maturities of marketable securities", "31,601", "5,627", "16,403
+"
+"Purchases of marketable securities", "(2,565)", "(1,488)", "(26,005)
+"
+"Net cash provided by (used in) investing activities", "(37,601)", "(49,833)", "(94,342)
+"
+"FINANCING ACTIVITIES:
+"
+"Common stock repurchased", "(6,000)", "—", "—
+"
+"Proceeds from short-term debt, and other", "41,553", "18,129", "5,142
+"
+"Repayments of short-term debt, and other", "(37,554)", "(25,677)", "(5,060)
+"
+"Proceeds from long-term debt", "21,166", "—", "—
+"
+"Repayments of long-term debt", "(1,258)", "(3,676)", "(9,182)
+"
+"Principal repayments of finance leases", "(7,941)", "(4,384)", "(2,043)
+"
+"Principal repayments of financing obligations", "(248)", "(271)", "(669)
+"
+"Net cash provided by (used in) financing activities", "9,718", "(15,879)", "(11,812)
+"
+"Foreign currency effect on cash, cash equivalents, and restricted cash", "(1,093)", "403", "(1,301)
+"
+"Net increase (decrease) in cash, cash equivalents, and restricted cash", "17,776", "19,637", "8,422
+"
+"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD", "$54,253", "$73,890", "$82,312
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"Net product sales", "$242,901", "$255,887", "$272,311
+"
+"Net service sales", "271,082", "318,898", "365,648
+"
+"Total net sales", "513,983", "574,785", "637,959
+"
+"Operating expenses:
+"
+"Cost of sales", "288,831", "304,739", "326,288
+"
+"Fulfillment", "84,299", "90,619", "98,505
+"
+"Technology and infrastructure", "73,213", "85,622", "88,544
+"
+"Sales and marketing", "42,238", "44,370", "43,907
+"
+"General and administrative", "11,891", "11,816", "11,359
+"
+"Other operating expense (income), net", "1,263", "767", "763
+"
+"Total operating expenses", "501,735", "537,933", "569,366
+"
+"Operating income", "12,248", "36,852", "68,593
+"
+"Interest income", "989", "2,949", "4,677
+"
+"Interest expense", "(2,367)", "(3,182)", "(2,406)
+"
+"Other income (expense), net", "(16,806)", "938", "(2,250)
+"
+"Total non-operating income (expense)", "(18,184)", "705", "21
+"
+"Income (loss) before income taxes", "(5,936)", "37,557", "68,614
+"
+"Benefit (provision) for income taxes", "3,217", "(7,120)", "(9,265)
+"
+"Equity-method investment activity, net of tax", "(3)", "(12)", "(101)
+"
+"Net income (loss)", "$(2,722)", "$30,425", "$59,248
+"
+"Basic earnings per share", "$(0.27)", "$2.95", "$5.66
+"
+"Diluted earnings per share", "$(0.27)", "$2.90", "$5.53
+"
+"Weighted-average shares used in computation of earnings per share:
+"
+"Basic", "10,189", "10,304", "10,473
+"
+"Diluted", "10,189", "10,492", "10,721
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"Net income (loss)", "$(2,722)", "$30,425", "$59,248
+"
+"Other comprehensive income (loss):
+"
+"Foreign currency translation adjustments, net of tax of $100, $(55), and $226", "(2,586)", "1,027", "(3,333)
+"
+"Available-for-sale debt securities:
+"
+"Change in net unrealized gains (losses), net of tax of $159, $(110), and $(2,086)", "(823)", "366", "6,339
+"
+"Less: reclassification adjustment for losses (gains) included in “Other income (expense), net,” net of tax of $0, $(15), and $(2)", "298", "50", "5
+"
+"Net change", "(525)", "416", "6,344
+"
+"Other, net of tax of $0, $(1), and $1", "—", "4", "(5)
+"
+"Total other comprehensive income (loss)", "(3,111)", "1,447", "3,006
+"
+"Comprehensive income (loss)", "$(5,833)", "$31,872", "$62,254
+"
+
+"", " ", "December 31, 2023", "December 31, 2024
+"
+"ASSETS
+"
+"Current assets:
+"
+"Cash and cash equivalents", "$73,387", "$78,779
+"
+"Marketable securities", "13,393", "22,423
+"
+"Inventories", "33,318", "34,214
+"
+"Accounts receivable, net and other", "52,253", "55,451
+"
+"Total current assets", "172,351", "190,867
+"
+"Property and equipment, net", "204,177", "252,665
+"
+"Operating leases", "72,513", "76,141
+"
+"Goodwill", "22,789", "23,074
+"
+"Other assets", "56,024", "82,147
+"
+"Total assets", "$527,854", "$624,894
+"
+"LIABILITIES AND STOCKHOLDERS’ EQUITY
+"
+"Current liabilities:
+"
+"Accounts payable", "$84,981", "$94,363
+"
+"Accrued expenses and other", "64,709", "66,965
+"
+"Unearned revenue", "15,227", "18,103
+"
+"Total current liabilities", "164,917", "179,431
+"
+"Long-term lease liabilities", "77,297", "78,277
+"
+"Long-term debt", "58,314", "52,623
+"
+"Other long-term liabilities", "25,451", "28,593
+"
+"Commitments and contingencies (Note 7)
+"
+"Stockholders’ equity:
+"
+"Preferred stock ($0.01 par value; 500 shares authorized; no shares issued or outstanding)", "—", "—
+"
+"Common stock ($0.01 par value; 100,000 shares authorized; 10,898 and 11,108 shares issued; 10,383 and 10,593 shares outstanding)", "109", "111
+"
+"Treasury stock, at cost", "(7,837)", "(7,837)
+"
+"Additional paid-in capital", "99,025", "120,864
+"
+"Accumulated other comprehensive income (loss)", "(3,040)", "(34)
+"
+"Retained earnings", "113,618", "172,866
+"
+"Total stockholders’ equity", "201,875", "285,970
+"
+"Total liabilities and stockholders’ equity", "$527,854", "$624,894
+"
+
+"", " ", "Common Stock", " ", " ", " ", "Accumulated Other Comprehensive Income (Loss)", "Retained Earnings", "Total Stockholders’ Equity
+"
+"", " ", "Shares", "Amount", "Treasury Stock", "Additional Paid-In Capital", " ", " ", " ", "
+"
+"Balance as of January 1, 2022", "10,175", "$106", "$(1,837)", "$55,437", "$(1,376)", "$85,915", "$138,245
+"
+"Net loss", "—", "—", "—", "—", "—", "(2,722)", "(2,722)
+"
+"Other comprehensive income (loss)", "—", "—", "—", "—", "(3,111)", "—", "(3,111)
+"
+"Stock-based compensation and issuance of employee benefit plan stock", "113", "2", "—", "19,629", "—", "—", "19,631
+"
+"Common stock repurchased", "(46)", "—", "(6,000)", "—", "—", "—", "(6,000)
+"
+"Balance as of December 31, 2022", "10,242", "108", "(7,837)", "75,066", "(4,487)", "83,193", "146,043
+"
+"Net income", "—", "—", "—", "—", "—", "30,425", "30,425
+"
+"Other comprehensive income (loss)", "—", "—", "—", "—", "1,447", "—", "1,447
+"
+"Stock-based compensation and issuance of employee benefit plan stock", "141", "1", "—", "23,959", "—", "—", "23,960
+"
+"Balance as of December 31, 2023", "10,383", "109", "(7,837)", "99,025", "(3,040)", "113,618", "201,875
+"
+"Net income", "—", "—", "—", "—", "—", "59,248", "59,248
+"
+"Other comprehensive income (loss)", "—", "—", "—", "—", "3,006", "—", "3,006
+"
+"Stock-based compensation and issuance of employee benefit plan stock", "210", "2", "—", "21,839", "—", "—", "21,841
+"
+"Balance as of December 31, 2024", "10,593", "$111", "$(7,837)", "$120,864", "$(34)", "$172,866", "$285,970
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"SUPPLEMENTAL CASH FLOW INFORMATION:
+"
+"Cash paid for interest on debt, net of capitalized interest", "$1,561", "$2,608", "$1,858
+"
+"Cash paid for operating leases", "$8,633", "$10,453", "$12,341
+"
+"Cash paid for interest on finance leases", "$374", "$308", "$287
+"
+"Cash paid for interest on financing obligations", "$207", "$196", "$219
+"
+"Cash paid for income taxes, net of refunds", "$6,035", "$11,179", "$12,308
+"
+"Assets acquired under operating leases", "$18,800", "$14,052", "$15,424
+"
+"Property and equipment acquired under finance leases, net of remeasurements and modifications", "$675", "$642", "$854
+"
+"Property and equipment recognized during the construction period of build-to-suit lease arrangements", "$3,187", "$357", "$97
+"
+"Property and equipment derecognized after the construction period of build-to-suit lease arrangements, with the associated leases recognized as operating", "$5,158", "$1,374", "$—
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"Shares used in computation of basic earnings per share", "10,189", "10,304", "10,473
+"
+"Total dilutive effect of outstanding stock awards", "—", "188", "248
+"
+"Shares used in computation of diluted earnings per share", "10,189", "10,492", "10,721
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"Marketable equity securities valuation gains (losses)", "$(13,870)", "$984", "$(1,278)
+"
+"Equity warrant valuation gains (losses)", "(2,132)", "26", "(192)
+"
+"Upward adjustments relating to equity investments in private companies", "76", "40", "49
+"
+"Foreign currency gains (losses)", "(340)", "65", "(408)
+"
+"Other, net", "(540)", "(177)", "(421)
+"
+"Total other income (expense), net", "$(16,806)", "$938", "$(2,250)
+"
+
+"", " ", "December 31, 2023", "December 31, 2024
+"
+"Gross property and equipment (1):
+"
+"Land and buildings", "$105,293", "$123,039
+"
+"Equipment", "185,039", "218,893
+"
+"Other assets", "5,116", "5,487
+"
+"Construction in progress", "28,840", "46,636
+"
+"Gross property and equipment", "324,288", "394,055
+"
+"Total accumulated depreciation and amortization (1)", "120,111", "141,390
+"
+"Total property and equipment, net", "$204,177", "$252,665
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"Operating lease cost", "$8,847", "$10,550", "$11,961
+"
+"Finance lease cost:
+"
+"Amortization of lease assets", "6,097", "5,899", "3,866
+"
+"Interest on lease liabilities", "361", "304", "285
+"
+"Finance lease cost", "6,458", "6,203", "4,151
+"
+"Variable lease cost", "1,852", "2,165", "2,465
+"
+"Total lease cost", "$17,157", "$18,918", "$18,577
+"
+
+"", " ", "December 31, 2023", "December 31, 2024
+"
+"Weighted-average remaining lease term – operating leases", "11.3 years", "10.6 years
+"
+"Weighted-average remaining lease term – finance leases", "11.9 years", "11.9 years
+"
+"Weighted-average discount rate – operating leases", "3.3%", "3.5%
+"
+"Weighted-average discount rate – finance leases", "2.7%", "3.0%
+"
+
+"", " ", "December 31, 2023", " ", " ", "
+"
+"", " ", "Operating Leases", "Finance Leases", "Total
+"
+"Gross lease liabilities", "$90,777", "$14,106", "$104,883
+"
+"Less: imputed interest", "(15,138)", "(1,997)", "(17,135)
+"
+"Present value of lease liabilities", "75,639", "12,109", "87,748
+"
+"Less: current portion of lease liabilities", "(8,419)", "(2,032)", "(10,451)
+"
+"Total long-term lease liabilities", "$67,220", "$10,077", "$77,297
+"
+
+"", " ", "December 31, 2024", " ", " ", "
+"
+"", " ", "Operating Leases", "Finance Leases", "Total
+"
+"Gross lease liabilities", "$95,294", "$12,520", "$107,814
+"
+"Less: imputed interest", "(15,698)", "(1,918)", "(17,616)
+"
+"Present value of lease liabilities", "79,596", "10,602", "90,198
+"
+"Less: current portion of lease liabilities", "(10,546)", "(1,375)", "(11,921)
+"
+"Total long-term lease liabilities", "$69,050", "$9,227", "$78,277
+"
+
+"", " ", "North America", "International", "AWS", "Consolidated
+"
+"Goodwill - January 1, 2023", "$16,621", "$2,411", "$1,256", "$20,288
+"
+"Acquisition activity", "2,494", "—", "—", "2,494
+"
+"Other adjustments (1)", "11", "1", "(5)", "7
+"
+"Goodwill - December 31, 2023", "19,126", "2,412", "1,251", "22,789
+"
+"Acquisition activity", "191", "77", "52", "320
+"
+"Other adjustments (1)", "(28)", "(4)", "(3)", "(35)
+"
+"Goodwill - December 31, 2024", "$19,289", "$2,485", "$1,300", "$23,074
+"
+
+"", " ", "December 31, 2023", " ", " ", "December 31, 2024", " ", " ", "Weighted Average Life Remaining
+"
+"", " ", "Acquired Intangibles, Gross (1)", "Accumulated Amortization (1)", "Acquired Intangibles, Net", "Acquired Intangibles, Gross (1)", "Accumulated Amortization (1)", "Acquired Intangibles, Net", "
+"
+"Finite-lived intangible assets (2):
+"
+"Marketing-related", "$2,643", "$(738)", "$1,905", "$2,629", "$(860)", "$1,769", "16.8
+"
+"Contract-based", "4,800", "(1,129)", "3,671", "5,767", "(1,541)", "4,226", "10.9
+"
+"Technology- and content-based", "743", "(340)", "403", "1,246", "(284)", "962", "3.2
+"
+"Customer-related", "749", "(188)", "561", "764", "(282)", "482", "5.7
+"
+"Total finite-lived intangible assets", "$8,935", "$(2,395)", "$6,540", "$10,406", "$(2,967)", "$7,439", "11.0
+"
+"IPR&D and other (3)", "$1,147", " ", "$1,147", "$1,163", " ", "$1,163", "
+"
+"Total acquired intangibles", "$10,082", "$(2,395)", "$7,687", "$11,569", "$(2,967)", "$8,602", "
+"
+
+"Year Ended December 31", " ", "Amortization Expense
+"
+"2025", "$994
+"
+"2026", "918
+"
+"2027", "796
+"
+"2028", "632
+"
+"2029", "615
+"
+"Thereafter", "3,484
+"
+"Total", "$7,439
+"
+
+"", " ", "Statutory Securities (1)", "Statutory Interest Rates", "Effective Interest Rates", "December 31, 2023", "December 31, 2024
+"
+"2014 Notes issuance of $6.0 billion", "2034 - 2044", "4.80% - 4.95%", "4.93% - 5.12%", "4,000", "2,750
+"
+"2017 Notes issuance of $17.0 billion", "2025 - 2057", "3.15% - 5.20%", "3.02% - 4.33%", "15,000", "13,000
+"
+"2020 Notes issuance of $10.0 billion", "2025 - 2060", "0.80% - 2.70%", "0.88% - 2.77%", "9,000", "9,000
+"
+"2021 Notes issuance of $18.5 billion", "2026 - 2061", "1.00% - 3.25%", "1.14% - 3.31%", "17,500", "15,000
+"
+"April 2022 Notes issuance of $12.8 billion", "2025 - 2062", "3.00% - 4.10%", "3.13% - 4.15%", "12,750", "11,250
+"
+"December 2022 Notes issuance of $8.3 billion", "2025 - 2032", "4.55% - 4.70%", "4.61% - 4.74%", "8,250", "7,000
+"
+"Credit Facility", " ", " ", " ", "682", "—
+"
+"Total face value of long-term debt", " ", " ", " ", "67,182", "58,000
+"
+"Unamortized discount and issuance costs, net", " ", " ", " ", "(374)", "(360)
+"
+"Less: current portion of long-term debt", " ", " ", " ", "(8,494)", "(5,017)
+"
+"Long-term debt", " ", " ", " ", "$58,314", "$52,623
+"
+
+"Year Ended December 31", " ", "Principal Payments
+"
+"2025", "$5,000
+"
+"2026", "2,750
+"
+"2027", "8,750
+"
+"2028", "2,250
+"
+"2029", "3,000
+"
+"Thereafter", "36,250
+"
+"Total", "$58,000
+"
+
+"Year Ended December 31", "2025", "2026", "2027", "2028", "2029", "Thereafter", "Total
+"
+"Long-term debt principal and interest", "$6,858", "$4,458", "$10,404", "$3,644", "$4,344", "$55,831", "$85,539
+"
+"Operating lease liabilities", "12,002", "11,023", "10,087", "9,205", "8,534", "44,443", "95,294
+"
+"Finance lease liabilities, including interest", "1,491", "1,495", "1,317", "1,114", "1,022", "6,081", "12,520
+"
+"Financing obligations, including interest (1)", "511", "515", "523", "531", "540", "6,397", "9,017
+"
+"Leases not yet commenced", "2,695", "3,691", "5,011", "4,253", "4,286", "41,691", "61,627
+"
+"Unconditional purchase obligations (2)", "8,536", "7,941", "5,413", "4,321", "3,868", "20,296", "50,375
+"
+"Other commitments (3)", "2,739", "1,470", "1,016", "923", "1,025", "11,456", "18,629
+"
+"Total commitments", "$34,832", "$30,593", "$33,771", "$23,991", "$23,619", "$186,195", "$333,001
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"Cost of sales", "$757", "$836", "$838
+"
+"Fulfillment", "2,745", "3,090", "2,973
+"
+"Technology and infrastructure", "10,621", "13,434", "12,150
+"
+"Sales and marketing", "3,875", "4,623", "4,084
+"
+"General and administrative", "1,623", "2,040", "1,966
+"
+"Total stock-based compensation expense (1)", "$19,621", "$24,023", "$22,011
+"
+
+"", " ", "Number of Units", "Weighted Average Grant-Date Fair Value
+"
+"Outstanding as of January 1, 2022", "279.9", "$134
+"
+"Units granted", "262.8", "142
+"
+"Units vested", "(113.3)", "114
+"
+"Units forfeited", "(45.0)", "143
+"
+"Outstanding as of December 31, 2022", "384.4", "144
+"
+"Units granted", "218.1", "106
+"
+"Units vested", "(139.9)", "143
+"
+"Units forfeited", "(56.8)", "135
+"
+"Outstanding as of December 31, 2023", "405.8", "125
+"
+"Units granted", "126.9", "183
+"
+"Units vested", "(209.7)", "132
+"
+"Units forfeited", "(39.9)", "133
+"
+"Outstanding as of December 31, 2024", "283.1", "145
+"
+
+"Year Ended", "2025", "2026", "2027", "2028", "2029", "Thereafter", "Total
+"
+"Scheduled vesting — restricted stock units", "146.0", "88.5", "34.3", "11.5", "1.4", "1.4", "283.1
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"U.S. Federal:
+"
+"Current", "$2,175", "$8,652", "$9,039
+"
+"Deferred", "(6,686)", "(5,505)", "(4,101)
+"
+"Total", "(4,511)", "3,147", "4,938
+"
+"U.S. State:
+"
+"Current", "1,074", "2,158", "2,109
+"
+"Deferred", "(1,302)", "(498)", "(453)
+"
+"Total", "(228)", "1,660", "1,656
+"
+"International:
+"
+"Current", "1,682", "2,186", "2,765
+"
+"Deferred", "(160)", "127", "(94)
+"
+"Total", "1,522", "2,313", "2,671
+"
+"Provision (benefit) for income taxes, net", "$(3,217)", "$7,120", "$9,265
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"U.S.", "$(8,225)", "$32,328", "$61,947
+"
+"International", "2,289", "5,229", "6,667
+"
+"Income (loss) before income taxes", "$(5,936)", "$37,557", "$68,614
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"Income taxes computed at the federal statutory rate", "$(1,246)", "$7,887", "$14,409
+"
+"Effect of:
+"
+"Tax impact of foreign earnings and losses", "(370)", "594", "199
+"
+"State taxes, net of federal benefits", "(173)", "1,307", "1,306
+"
+"Tax credits", "(1,006)", "(2,362)", "(2,805)
+"
+"Stock-based compensation (1)", "612", "1,047", "(1,688)
+"
+"Foreign income deduction (2)", "(1,258)", "(1,429)", "(2,379)
+"
+"Other, net", "224", "76", "223
+"
+"Total", "$(3,217)", "$7,120", "$9,265
+"
+
+"", " ", "December 31, 2023", "December 31, 2024
+"
+"Deferred tax assets (1):
+"
+"Loss carryforwards U.S. - Federal/States", "$610", "$692
+"
+"Loss carryforwards - Foreign", "2,796", "2,687
+"
+"Accrued liabilities, reserves, and other expenses", "3,751", "4,254
+"
+"Stock-based compensation", "5,279", "4,089
+"
+"Depreciation and amortization", "1,114", "1,133
+"
+"Operating lease liabilities", "19,922", "20,921
+"
+"Capitalized research and development", "14,800", "22,701
+"
+"Other items", "745", "1,688
+"
+"Tax credits", "1,582", "1,773
+"
+"Total gross deferred tax assets", "50,599", "59,938
+"
+"Less valuation allowances (2)", "(4,811)", "(4,893)
+"
+"Deferred tax assets, net of valuation allowances", "45,788", "55,045
+"
+"Deferred tax liabilities:
+"
+"Depreciation and amortization", "(12,454)", "(16,240)
+"
+"Operating lease assets", "(18,648)", "(19,517)
+"
+"Other items", "(1,489)", "(3,323)
+"
+"Net deferred tax assets (liabilities), net of valuation allowances", "$13,197", "$15,965
+"
+
+"", " ", "December 31, 2022", "December 31, 2023", "December 31, 2024
+"
+"Gross tax contingencies – January 1", "$3,242", "$4,002", "$5,228
+"
+"Gross increases to tax positions in prior periods", "274", "440", "154
+"
+"Gross decreases to tax positions in prior periods", "(172)", "(38)", "(129)
+"
+"Gross increases to current period tax positions", "706", "1,009", "1,392
+"
+"Settlements with tax authorities", "(20)", "(106)", "(9)
+"
+"Lapse of statute of limitations", "(28)", "(79)", "(151)
+"
+"Gross tax contingencies – December 31 (1)", "$4,002", "$5,228", "$6,485
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"North America
+"
+"Net sales", "$315,880", "$352,828", "$387,497
+"
+"Operating expenses", "318,727", "337,951", "362,530
+"
+"Operating income (loss)", "$(2,847)", "$14,877", "$24,967
+"
+"International
+"
+"Net sales", "$118,007", "$131,200", "$142,906
+"
+"Operating expenses", "125,753", "133,856", "139,114
+"
+"Operating income (loss)", "$(7,746)", "$(2,656)", "$3,792
+"
+"AWS
+"
+"Net sales", "$80,096", "$90,757", "$107,556
+"
+"Operating expenses", "57,255", "66,126", "67,722
+"
+"Operating income", "$22,841", "$24,631", "$39,834
+"
+"Consolidated
+"
+"Net sales", "$513,983", "$574,785", "$637,959
+"
+"Operating expenses", "501,735", "537,933", "569,366
+"
+"Operating income", "12,248", "36,852", "68,593
+"
+"Total non-operating income (expense)", "(18,184)", "705", "21
+"
+"Benefit (provision) for income taxes", "3,217", "(7,120)", "(9,265)
+"
+"Equity-method investment activity, net of tax", "(3)", "(12)", "(101)
+"
+"Net income (loss)", "$(2,722)", "$30,425", "$59,248
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"Net Sales:
+"
+"Online stores (1)", "$220,004", "$231,872", "$247,029
+"
+"Physical stores (2)", "18,963", "20,030", "21,215
+"
+"Third-party seller services (3)", "117,716", "140,053", "156,146
+"
+"Advertising services (4)", "37,739", "46,906", "56,214
+"
+"Subscription services (5)", "35,218", "40,209", "44,374
+"
+"AWS", "80,096", "90,757", "107,556
+"
+"Other (6)", "4,247", "4,958", "5,425
+"
+"Consolidated", "$513,983", "$574,785", "$637,959
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"United States", "$356,113", "$395,637", "$438,015
+"
+"Germany", "33,598", "37,588", "40,856
+"
+"United Kingdom", "30,074", "33,591", "37,855
+"
+"Japan", "24,396", "26,002", "27,401
+"
+"Rest of world", "69,802", "81,967", "93,832
+"
+"Consolidated", "$513,983", "$574,785", "$637,959
+"
+
+"", " ", "December 31, 2022", "December 31, 2023", "December 31, 2024
+"
+"North America (1)", "$185,268", "$196,029", "$210,120
+"
+"International (1)", "64,666", "69,718", "69,487
+"
+"AWS (2)", "88,491", "108,533", "155,953
+"
+"Corporate", "124,250", "153,574", "189,334
+"
+"Consolidated", "$462,675", "$527,854", "$624,894
+"
+
+"", " ", "December 31, 2022", "December 31, 2023", "December 31, 2024
+"
+"North America", "$90,076", "$93,632", "$103,041
+"
+"International", "23,347", "24,357", "25,618
+"
+"AWS", "60,324", "72,701", "110,683
+"
+"Corporate", "12,968", "13,487", "13,323
+"
+"Consolidated", "$186,715", "$204,177", "$252,665
+"
+
+"", " ", "Year Ended December 31, 2022", "Year Ended December 31, 2023", "Year Ended December 31, 2024
+"
+"North America (1)", "$23,682", "$17,529", "$24,348
+"
+"International (1)", "6,711", "4,144", "6,643
+"
+"AWS (2)", "27,755", "24,843", "53,267
+"
+"Corporate", "2,688", "1,828", "1,494
+"
+"Consolidated", "$60,836", "$48,344", "$85,752
+"
+
+"Year Ended December 31", "2022", "2023", "2024
+"
+"North America", "$11,565", "$13,678", "$14,285
+"
+"International", "3,483", "4,016", "4,462
+"
+"AWS", "9,876", "12,531", "13,320
+"
+"Consolidated", "$24,924", "$30,225", "$32,067
+"
+
+"Year Ended December 31", "Amazon.com, Inc.", "NYSE Technology Index", "S&P 500 Index", "S&P 500 Consumer Discretionary Distribution & Retail Index
+"
+"2019", "$100", "100", "100", "100
+"
+"2020", "$176", "173", "118", "146
+"
+"2021", "$180", "203", "152", "175
+"
+"2022", "$91", "119", "125", "115
+"
+"2023", "$164", "201", "158", "163
+"
+"2024", "$237", "247", "197", "218
+"
+
